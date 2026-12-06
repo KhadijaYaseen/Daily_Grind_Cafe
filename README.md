@@ -15,6 +15,9 @@ A clean two-screen Flutter POS & Cafe Billing application built for **Mobile App
 | :---: | :---: |
 | <img src="screenshots/new_bill_ui.png" width="260" alt="New Bill UI" /> | <img src="screenshots/receipt_ui.png" width="260" alt="Receipt UI" /> |
 
+## Demo Video (2x Speed Walkthrough)
+- [Watch / Download 2x Walkthrough Video (MP4)](demo/Daily_Grind_Cafe_Demo_2x.mp4)
+
 ## Project Structure
 - `lib/main.dart` — App entry point launching `NewBillScreen`.
 - `lib/models/menu_item.dart` — `MenuItem` data model (`name`, `category`, `price`, `quantity`, `icon`).
